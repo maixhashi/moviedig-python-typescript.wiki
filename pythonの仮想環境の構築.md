@@ -11,5 +11,5 @@ pip install pygame
 ```
 
 ```
-python game.py
+python main.py
 ```
